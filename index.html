@@ -352,7 +352,7 @@ function publicCard(c){
   <dl><dt>Pre-K pupils, October 2025</dt><dd>${lab(c.prek,c.prek_label)}</dd><dt>Kindergarten pupils, October 2025</dt><dd>${lab(c.k,c.k_label)}</dd>${c.ee?`<dt>Early education (under 3)</dt><dd>${c.ee.toLocaleString()}</dd>`:''}<dt>All grades, October 2025</dt><dd>${c.all.toLocaleString()}</dd>
   <dt>Change from October 2024, pre-K</dt><dd>${chg(c.prek,c.prek_prev)}</dd><dt>Change from October 2024, kindergarten</dt><dd>${chg(c.k,c.k_prev)}</dd></dl>
   <p class="callout">Free public pre-K is open only to children who qualify (low income, English learner, homeless or in foster care, or the child of a military member, a Star of Texas Award recipient or a public school teacher); a voucher pre-K account uses the same rule. Kindergarten is open to all.</p>
-  <p class="muted">TEA PEIMS enrolment snapshots, last Friday of October 2025 and 2024 (counts under a threshold are masked by TEA as “<10”, “<20” and so on; the estimate shown is half the ceiling); location, grade span and principal from TEA's school directory layer (AskTED export, 2024-25). <a href="https://txschools.gov/schools/${esc(c.id)}/overview" rel="noopener">State report card for this campus</a>.</p>`;
+  <p class="muted">TEA PEIMS enrolment snapshots, last Friday of October 2025 and 2024 (counts under a threshold are masked by TEA as “<10”, “<20” and so on; the estimate shown is half the ceiling); location, grade span and principal from TEA's school directory layer (AskTED export, 2024-25). <a href="https://txschools.gov/?view=schools&lng=en" rel="noopener">Find this campus on TXschools.gov (state report cards)</a>.</p>`;
   d.hidden=false; d.scrollTop=0;
 }
 window.publicCard=publicCard;
