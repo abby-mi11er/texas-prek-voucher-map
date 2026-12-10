@@ -1,0 +1,300 @@
+{
+ "built": "2026-12-10",
+ "payments_as_of": "2026-10-30",
+ "donations_through": "2026-12-02",
+ "approved_campuses": 2825,
+ "paid_schools": 2059,
+ "paid_total": 297282108,
+ "prek_only_paid": 854,
+ "prek_only_dollars": 13923412,
+ "mapped_paid": 1915,
+ "unmapped_paid": 144,
+ "schools_with_boards": 824,
+ "schools_with_donors": 8,
+ "founders_gifts": [
+  {
+   "donor": "MacKenzie Price",
+   "date": "2023-06-29",
+   "amount": 50000.0,
+   "recipient": "Texans for Greg Abbott"
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2024-01-10",
+   "amount": 10000.0,
+   "recipient": "Burrows, Dustin R."
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2024-01-10",
+   "amount": 9606.0,
+   "recipient": "Friends of Dr. Greg Bonnen"
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2024-01-14",
+   "amount": 10000.0,
+   "recipient": "ActBlue Texas"
+  },
+  {
+   "donor": "Future of Education LLC (Prices' address)",
+   "date": "2024-01-23",
+   "amount": 250000.0,
+   "recipient": "AFC Victory Fund"
+  },
+  {
+   "donor": "Andrew Price",
+   "date": "2024-01-24",
+   "amount": 250000.0,
+   "recipient": "Family Empowerment Coalition PAC"
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2024-01-29",
+   "amount": 30000.0,
+   "recipient": "ActBlue Texas"
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2024-02-07",
+   "amount": 25000.0,
+   "recipient": "ActBlue Texas"
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2024-02-16",
+   "amount": 25000.0,
+   "recipient": "ActBlue Texas"
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2024-02-20",
+   "amount": 25000.0,
+   "recipient": "ActBlue Texas"
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2024-06-11",
+   "amount": 200000.0,
+   "recipient": "Texans for Greg Abbott"
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2024-10-28",
+   "amount": 200000.0,
+   "recipient": "Texans for Greg Abbott"
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2025-06-30",
+   "amount": 500000.0,
+   "recipient": "Texans for Greg Abbott"
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2025-10-21",
+   "amount": 100000.0,
+   "recipient": "Texans for Greg Abbott"
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2025-10-24",
+   "amount": 100000.0,
+   "recipient": "Texans for Greg Abbott"
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2025-11-03",
+   "amount": 100000.0,
+   "recipient": "Texans for Kelly Hancock"
+  },
+  {
+   "donor": "Andrew Price",
+   "date": "2025-11-25",
+   "amount": 50000.0,
+   "recipient": "Burrows, Dustin R."
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2025-12-08",
+   "amount": 10000.0,
+   "recipient": "Buckley, Bradley L."
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2025-12-12",
+   "amount": 100000.0,
+   "recipient": "ActBlue Texas"
+  },
+  {
+   "donor": "Andrew Price",
+   "date": "2026-02-02",
+   "amount": 5205.08,
+   "recipient": "Borrego, Jorge Antonio"
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2026-02-19",
+   "amount": 100000.0,
+   "recipient": "Texans for Kelly Hancock"
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2026-06-29",
+   "amount": 500000.0,
+   "recipient": "Texans for Greg Abbott"
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2026-06-30",
+   "amount": 100000.0,
+   "recipient": "Huffines, Donald B."
+  },
+  {
+   "donor": "Joseph Liemandt",
+   "date": "2026-09-01",
+   "amount": 25000.0,
+   "recipient": "Burrows, Dustin R."
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2026-09-15",
+   "amount": 10000.0,
+   "recipient": "Middleton II, David M."
+  },
+  {
+   "donor": "MacKenzie Price",
+   "date": "2026-09-22",
+   "amount": 50000.0,
+   "recipient": "Texans for Dan Patrick"
+  }
+ ],
+ "pacs": [
+  {
+   "PAC": "AFC Victory Fund",
+   "kind": "voucher",
+   "gifts": 151,
+   "raised": 17383446,
+   "spent": 19386660,
+   "given_to_campaigns": 2901848
+  },
+  {
+   "PAC": "Family Empowerment Coalition PAC",
+   "kind": "voucher",
+   "gifts": 47,
+   "raised": 1463655,
+   "spent": 1684387,
+   "given_to_campaigns": 1335000
+  },
+  {
+   "PAC": "Texans for Educational Freedom",
+   "kind": "voucher",
+   "gifts": 33,
+   "raised": 1338183,
+   "spent": 1310563,
+   "given_to_campaigns": 0
+  },
+  {
+   "PAC": "Parent Empowerment PAC",
+   "kind": "voucher",
+   "gifts": 151,
+   "raised": 106484,
+   "spent": 88277,
+   "given_to_campaigns": 0
+  },
+  {
+   "PAC": "Texas Federation for Children PAC",
+   "kind": "voucher",
+   "gifts": 5,
+   "raised": 83300,
+   "spent": 136414,
+   "given_to_campaigns": 2770
+  },
+  {
+   "PAC": "Texas Early Childcare PAC",
+   "kind": "pre-K / child care",
+   "gifts": 18,
+   "raised": 25157,
+   "spent": 31927,
+   "given_to_campaigns": 31927
+  },
+  {
+   "PAC": "Early Childhood Caucus",
+   "kind": "pre-K / child care",
+   "gifts": 9,
+   "raised": 11410,
+   "spent": 17505,
+   "given_to_campaigns": 0
+  },
+  {
+   "PAC": "Texas Licensed Child Care Association PAC",
+   "kind": "pre-K / child care",
+   "gifts": 16,
+   "raised": 3749,
+   "spent": 500,
+   "given_to_campaigns": 500
+  },
+  {
+   "PAC": "Texans for Educational Excellence",
+   "kind": "voucher",
+   "gifts": 2,
+   "raised": 1450,
+   "spent": 1296,
+   "given_to_campaigns": 0
+  }
+ ],
+ "milestones": [
+  {
+   "date": "2025-05-03",
+   "event": "SB 2 signed"
+  },
+  {
+   "date": "2025-07-01",
+   "event": "Kelly Hancock becomes acting comptroller (Abbott-endorsed candidate)"
+  },
+  {
+   "date": "2025-08-22",
+   "event": "Proposed rules published: pre-K in the $2,000 home-school category"
+  },
+  {
+   "date": "2025-09-30",
+   "event": "Public hearing; providers and the House sponsor object"
+  },
+  {
+   "date": "2025-10-06",
+   "event": "Odyssey chosen to administer the program"
+  },
+  {
+   "date": "2025-11-25",
+   "event": "Final rules: pre-K gets the full amount ($10,474 for 2026-27)"
+  },
+  {
+   "date": "2025-12-09",
+   "event": "School applications open"
+  },
+  {
+   "date": "2026-02-04",
+   "event": "Family applications open"
+  },
+  {
+   "date": "2026-03-03",
+   "event": "Hancock loses the primary to Don Huffines"
+  },
+  {
+   "date": "2026-04-22",
+   "event": "First awards announced"
+  },
+  {
+   "date": "2026-07-01",
+   "event": "First accounts funded"
+  },
+  {
+   "date": "2026-07-02",
+   "event": "Abbott appoints Huffines comptroller (sworn in Aug. 1)"
+  },
+  {
+   "date": "2026-10-30",
+   "event": "Dashboard data date"
+  }
+ ]
+}

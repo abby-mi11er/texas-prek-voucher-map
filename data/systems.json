@@ -1,0 +1,98 @@
+[
+ {
+  "system": "Alpha School family",
+  "type": "alpha",
+  "approved": 4,
+  "paid": 6,
+  "dollars": 7233701,
+  "prek_only_paid": 0
+ },
+ {
+  "system": "Primrose",
+  "type": "chain",
+  "approved": 118,
+  "paid": 94,
+  "dollars": 1501466,
+  "prek_only_paid": 94
+ },
+ {
+  "system": "Kids R Kids",
+  "type": "chain",
+  "approved": 65,
+  "paid": 56,
+  "dollars": 875860,
+  "prek_only_paid": 47
+ },
+ {
+  "system": "Goddard",
+  "type": "chain",
+  "approved": 40,
+  "paid": 27,
+  "dollars": 551204,
+  "prek_only_paid": 23
+ },
+ {
+  "system": "Kiddie Academy",
+  "type": "chain",
+  "approved": 31,
+  "paid": 28,
+  "dollars": 476904,
+  "prek_only_paid": 28
+ },
+ {
+  "system": "Children's Lighthouse",
+  "type": "chain",
+  "approved": 29,
+  "paid": 23,
+  "dollars": 361152,
+  "prek_only_paid": 21
+ },
+ {
+  "system": "The Learning Experience",
+  "type": "chain",
+  "approved": 20,
+  "paid": 12,
+  "dollars": 274100,
+  "prek_only_paid": 10
+ },
+ {
+  "system": "Ivy Kids",
+  "type": "chain",
+  "approved": 16,
+  "paid": 12,
+  "dollars": 248402,
+  "prek_only_paid": 12
+ },
+ {
+  "system": "Children's Courtyard (Learning Care Group)",
+  "type": "chain",
+  "approved": 40,
+  "paid": 15,
+  "dollars": 196104,
+  "prek_only_paid": 11
+ },
+ {
+  "system": "Lionheart",
+  "type": "chain",
+  "approved": 5,
+  "paid": 1,
+  "dollars": 1250,
+  "prek_only_paid": 1
+ },
+ {
+  "system": "Montessori (name only, not one system)",
+  "type": "montessori",
+  "approved": 161,
+  "paid": 124,
+  "dollars": 5874263,
+  "prek_only_paid": 72
+ },
+ {
+  "system": "Independent",
+  "type": "independent",
+  "approved": 2242,
+  "paid": 1661,
+  "dollars": 279687703,
+  "prek_only_paid": 535
+ }
+]
