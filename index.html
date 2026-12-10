@@ -251,7 +251,7 @@ function renderTiles(rows){
   document.getElementById('tiles').innerHTML=`
     <div class="tile"><div class="k">Schools paid</div><div class="v">${prim.length.toLocaleString()}</div><div class="s">of ${META.paid_schools.toLocaleString()} statewide</div></div>
     <div class="tile"><div class="k">Voucher money paid</div><div class="v">${moneyS(tot)}</div><div class="s">to 30 Oct 2026</div></div>
-    <div class="tile"><div class="k">Pre-K/K-only centers</div><div class="v">${pk.length.toLocaleString()}</div><div class="s">${tot?((100*pkd/tot).toFixed(1)+'% of this money'):''}</div></div>
+    <div class="tile"><div class="k">Pre-K and K children funded</div><div class="v">${META.estimate?META.estimate.kids_pkk.toLocaleString():'21,261'}</div><div class="s">${META.estimate?Math.round(100*META.estimate.kids_pkk/META.estimate.kids)+'% of '+META.estimate.kids.toLocaleString()+' funded children · est. '+Math.round(META.estimate.share_mid)+'% of the money':''}</div><div class="s">${pk.length.toLocaleString()} pre-K/K-only centers${tot?(', '+(100*pkd/tot).toFixed(1)+'% of this money'):''}</div></div>
     <div class="tile"><div class="k">Board members who gave</div><div class="v">${gave.size}</div><div class="s">${money(gaveTot)} to Abbott + Patrick</div></div>`;
 }
 function cardHTML(s){
@@ -375,7 +375,7 @@ window.selectSchool=select;
 function welcome(){
   const d=document.getElementById('drawer');
   d.innerHTML=`<button class="close" aria-label="Close" onclick="closeDrawer()">×</button><div class="eyebrow">Start here</div><h2>Where the voucher money went, and who gave</h2>
-  <p>Texas paid <b>${money(META.paid_total)}</b> to <b>${META.paid_schools.toLocaleString()}</b> private schools in the program's first four months. Pre-K/K-only centers are the biggest group of approved providers but got <b>${(100*META.prek_only_dollars/META.paid_total).toFixed(1)}%</b> of the money. Counting the pre-K and kindergarten pupils inside larger schools, an estimate from each school's grade mix puts the money that reached those pupils at about <b>${META.estimate?money(META.estimate.mid):''}</b>, ${META.estimate?META.estimate.share_mid:''}% (see Key findings). The single largest recipient is Texas Sports Academy of the Alpha School family, whose founders gave the Governor and the two comptrollers more than any other operator.</p>
+  <p>Texas paid <b>${money(META.paid_total)}</b> to <b>${META.paid_schools.toLocaleString()}</b> private schools in the program's first four months. Pre-K and kindergarten children are <b>${META.estimate?META.estimate.kids_pkk.toLocaleString():'21,261'}</b> of the ${META.estimate?META.estimate.kids.toLocaleString():'111,327'} funded, about <b>19%</b>; pre-K/K-only centers are the biggest group of approved providers but got <b>${(100*META.prek_only_dollars/META.paid_total).toFixed(1)}%</b> of the money. Counting the pre-K and kindergarten pupils inside larger schools, an estimate from each school's grade mix puts the money that reached those pupils at about <b>${META.estimate?money(META.estimate.mid):''}</b>, ${META.estimate?META.estimate.share_mid:''}% (see Key findings). The single largest recipient is Texas Sports Academy of the Alpha School family, whose founders gave the Governor and the two comptrollers more than any other operator.</p>
   <div class="welcome"><div class="quick">
     <button class="btn" onclick="quick('alpha')">Show the Alpha School family</button>
     <button class="btn" onclick="quick('gave')">Schools where a board member gave</button>
