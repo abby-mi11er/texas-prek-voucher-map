@@ -1,0 +1,56 @@
+[
+ {
+  "who": "Pre-K children already funded by vouchers (Nov. 2026)",
+  "children": 11307,
+  "cost": 118429518,
+  "note": "what the program is already committed to for the year"
+ },
+ {
+  "who": "Kindergarten children already funded",
+  "children": 9954,
+  "cost": 104258196,
+  "note": ""
+ },
+ {
+  "who": "Eligible pre-K applicants not funded (waiting list)",
+  "children": 8190,
+  "cost": 85782060,
+  "note": "clears the pre-K queue"
+ },
+ {
+  "who": "Eligible kindergarten applicants not funded",
+  "children": 13778,
+  "cost": 144310772,
+  "note": "clears the kindergarten queue"
+ },
+ {
+  "who": "Every eligible pre-K applicant, 2026-27",
+  "children": 19497,
+  "cost": 204211578,
+  "note": ""
+ },
+ {
+  "who": "Every eligible pre-K and K applicant, 2026-27",
+  "children": 43229,
+  "cost": 452780546,
+  "note": ""
+ },
+ {
+  "who": "Children on the child-care scholarship waiting list (lower bound)",
+  "children": 100000,
+  "cost": 1047400000,
+  "note": "TWC-administered subsidy with a higher income limit (about $80,000 for a family of three, per the Chronicle)"
+ },
+ {
+  "who": "Every child now in public pre-K (Oct. 2025)",
+  "children": 249072,
+  "cost": 2608780128,
+  "note": "illustrative: moving all public pre-K to vouchers"
+ },
+ {
+  "who": "Every child now in public pre-K and kindergarten",
+  "children": 599298,
+  "cost": 6277047252,
+  "note": "illustrative"
+ }
+]
