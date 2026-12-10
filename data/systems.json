@@ -2,7 +2,7 @@
  {
   "system": "Alpha School family",
   "type": "alpha",
-  "approved": 4,
+  "approved": 7,
   "paid": 6,
   "dollars": 7233701,
   "prek_only_paid": 0
@@ -90,7 +90,7 @@
  {
   "system": "Independent",
   "type": "independent",
-  "approved": 2242,
+  "approved": 2293,
   "paid": 1661,
   "dollars": 279687703,
   "prek_only_paid": 535
