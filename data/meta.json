@@ -221,6 +221,134 @@
    }
   ]
  },
+ "scenarios": [
+  {
+   "who": "Pre-K children already funded by vouchers (Nov. 2026)",
+   "children": 11307,
+   "cost": 118429518,
+   "note": "what the program is already committed to for the year"
+  },
+  {
+   "who": "Kindergarten children already funded",
+   "children": 9954,
+   "cost": 104258196,
+   "note": ""
+  },
+  {
+   "who": "Eligible pre-K applicants not funded (waiting list)",
+   "children": 8190,
+   "cost": 85782060,
+   "note": "clears the pre-K queue"
+  },
+  {
+   "who": "Eligible kindergarten applicants not funded",
+   "children": 13778,
+   "cost": 144310772,
+   "note": "clears the kindergarten queue"
+  },
+  {
+   "who": "Every eligible pre-K applicant, 2026-27",
+   "children": 19497,
+   "cost": 204211578,
+   "note": ""
+  },
+  {
+   "who": "Every eligible pre-K and K applicant, 2026-27",
+   "children": 43229,
+   "cost": 452780546,
+   "note": ""
+  },
+  {
+   "who": "Children on the child-care scholarship waiting list (lower bound)",
+   "children": 100000,
+   "cost": 1047400000,
+   "note": "TWC-administered subsidy with a higher income limit (about $80,000 for a family of three, per the Chronicle)"
+  },
+  {
+   "who": "Every child now in public pre-K (Oct. 2025)",
+   "children": 249072,
+   "cost": 2608780128,
+   "note": "illustrative: moving all public pre-K to vouchers"
+  },
+  {
+   "who": "Every child now in public pre-K and kindergarten",
+   "children": 599298,
+   "cost": 6277047252,
+   "note": "illustrative"
+  }
+ ],
+ "grades": [
+  {
+   "grade": "Pre-K",
+   "eligible": 19497,
+   "funded": 11307
+  },
+  {
+   "grade": "K",
+   "eligible": 23732,
+   "funded": 9954
+  },
+  {
+   "grade": "1st",
+   "eligible": 21675,
+   "funded": 9601
+  },
+  {
+   "grade": "2nd",
+   "eligible": 20892,
+   "funded": 9350
+  },
+  {
+   "grade": "3rd",
+   "eligible": 20860,
+   "funded": 9518
+  },
+  {
+   "grade": "4th",
+   "eligible": 20299,
+   "funded": 9352
+  },
+  {
+   "grade": "5th",
+   "eligible": 20195,
+   "funded": 9010
+  },
+  {
+   "grade": "6th",
+   "eligible": 20084,
+   "funded": 9036
+  },
+  {
+   "grade": "7th",
+   "eligible": 17853,
+   "funded": 7784
+  },
+  {
+   "grade": "8th",
+   "eligible": 15998,
+   "funded": 6885
+  },
+  {
+   "grade": "9th",
+   "eligible": 15090,
+   "funded": 6093
+  },
+  {
+   "grade": "10th",
+   "eligible": 12874,
+   "funded": 5315
+  },
+  {
+   "grade": "11th",
+   "eligible": 10944,
+   "funded": 4482
+  },
+  {
+   "grade": "12th",
+   "eligible": 8719,
+   "funded": 3640
+  }
+ ],
  "public_prek": {
   "rows": [
    {
