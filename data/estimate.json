@@ -51,7 +51,7 @@
  ],
  "per_child": [
   {
-   "group": "Pre-K and kindergarten",
+   "group": "Pre-K and kindergarten (estimate)",
    "dollars": 66088679,
    "dollars_low": 57814555,
    "dollars_high": 71087823,
@@ -61,7 +61,7 @@
    "per_child_high": 3344
   },
   {
-   "group": "Grades 1 to 12",
+   "group": "Grades 1 to 12 (estimate)",
    "dollars": 231193429,
    "dollars_low": 226194285,
    "dollars_high": 239467553,
@@ -71,7 +71,7 @@
    "per_child_high": 2659
   },
   {
-   "group": "All funded children",
+   "group": "All funded children (reported)",
    "dollars": 297282108,
    "dollars_low": 297282108,
    "dollars_high": 297282108,
