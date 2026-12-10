@@ -10,8 +10,9 @@ Interactive map of Texas pre-K, public and private, in the first year of the sta
   pre-K and kindergarten voucher would cost under several scenarios (Key findings, sections 6 to 8).
 
 - `index.html` - the map (static page; MapLibre GL JS from a CDN, OpenFreeMap basemap tiles). Open it directly or serve with GitHub Pages.
+- `prek-cost.html` - the page "Could the voucher pay for pre-K and kindergarten, and what would it cost?" (rule, demand by grade, cost scenarios, public seat vs voucher seat).
 - `data/schools.json`, `data/systems.json`, `data/meta.json`, `data/schools.csv` - the private schools and totals behind the map.
 - `data/public_prek_campuses.json`, `data/estimate.json`, `data/public_prek.json`, `data/scenarios.json`, `data/compare.json` - the public campuses, the pre-K/K estimate and the cost scenarios.
-- `docs/` - the short and full reports and the methods note (PDF).
+- `docs/` - the short and full reports, the methods note and the Key findings tab (PDF).
 
 Every number traces to a public record named on the card or in "How to read this". Built 2026-12-10.
