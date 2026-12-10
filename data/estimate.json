@@ -48,5 +48,40 @@
    "how": "average of the others (22%)",
    "pkk_mid": 4947863
   }
- ]
+ ],
+ "per_child": [
+  {
+   "group": "Pre-K and kindergarten",
+   "dollars": 66088679,
+   "dollars_low": 57814555,
+   "dollars_high": 71087823,
+   "children": 21261,
+   "per_child": 3108,
+   "per_child_low": 2719,
+   "per_child_high": 3344
+  },
+  {
+   "group": "Grades 1 to 12",
+   "dollars": 231193429,
+   "dollars_low": 226194285,
+   "dollars_high": 239467553,
+   "children": 90066,
+   "per_child": 2567,
+   "per_child_low": 2511,
+   "per_child_high": 2659
+  },
+  {
+   "group": "All funded children",
+   "dollars": 297282108,
+   "dollars_low": 297282108,
+   "dollars_high": 297282108,
+   "children": 111327,
+   "per_child": 2670,
+   "per_child_low": 2670,
+   "per_child_high": 2670
+  }
+ ],
+ "marketplace": 51267200,
+ "kids_pkk": 21261,
+ "kids": 111327
 }
