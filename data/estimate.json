@@ -1,0 +1,52 @@
+{
+ "mid": 66088679,
+ "low": 57814555,
+ "high": 71087823,
+ "even_split": 55393390,
+ "per_child_uniform": 56780883,
+ "total": 297282108,
+ "share_mid": 22.2,
+ "share_low": 19.4,
+ "share_high": 23.9,
+ "share_even": 18.6,
+ "matched_prek_through": 428,
+ "n_prek_through": 649,
+ "matched_dollar_share": 76,
+ "groups": [
+  {
+   "kind": "Pre-K/K-only centers",
+   "schools": 854,
+   "paid": 13923412,
+   "how": "all of it (100%)",
+   "pkk_mid": 13923412
+  },
+  {
+   "kind": "Schools from pre-K up to higher grades",
+   "schools": 649,
+   "paid": 179522110,
+   "how": "each school's pre-K + K share of pupils",
+   "pkk_mid": 43436588
+  },
+  {
+   "kind": "Schools from kindergarten up",
+   "schools": 237,
+   "paid": 54046206,
+   "how": "each school's K share of pupils",
+   "pkk_mid": 3780816
+  },
+  {
+   "kind": "Schools starting at grade 1 or later",
+   "schools": 122,
+   "paid": 27533752,
+   "how": "none (0%)",
+   "pkk_mid": 0
+  },
+  {
+   "kind": "Schools not in the state provider list",
+   "schools": 197,
+   "paid": 22256628,
+   "how": "average of the others (22%)",
+   "pkk_mid": 4947863
+  }
+ ]
+}
