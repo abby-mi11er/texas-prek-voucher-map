@@ -1,0 +1,40 @@
+{
+ "caption": "How public pre-K and a voucher pre-K account are funded, and the statute behind each",
+ "columns": [
+  "Public pre-K (school districts and charters)",
+  "Voucher pre-K (Texas Education Freedom Account)"
+ ],
+ "rows": [
+  {
+   "item": "Governing law",
+   "public": "Education Code chapter 29, subchapter E, “Prekindergarten” (§§29.151–29.172); money flows through chapter 48, the Foundation School Program.",
+   "voucher": "Education Code chapter 29, subchapter J, “Education Savings Account Program” (§§29.351–29.374), added by SB 2, 89th Legislature (2025); Comptroller rules; administered by the Comptroller through Odyssey."
+  },
+  {
+   "item": "Who qualifies",
+   "public": "§29.153(b): a child at least three years old who is an English learner, educationally disadvantaged (eligible for free or reduced-price lunch), homeless, the child of an active-duty or injured or killed service member, in or formerly in state conservatorship or foster care, or the child of a Star of Texas Award recipient, and, since HB 2 (2025, effective 2025-26), the child of a public school classroom teacher. A district must offer free pre-K once it has 15 eligible four-year-olds (§29.153(a-1)).",
+   "voucher": "§29.355(a)(2): any child eligible to attend public school under §25.001 or, for pre-K, to enroll in a district pre-K program under §29.153, i.e. the same list; the child must be a citizen or lawfully admitted, and places go by priority tier subject to funding. A disability alone does not qualify a pre-K child."
+  },
+  {
+   "item": "Where the money comes from",
+   "public": "State aid plus local property tax under chapter 48 (recapture under chapter 49), driven by attendance: §48.005 counts pre-K attendance (full-day funding for eligible four-year-olds from 2025-26 under HB 2, per TEA’s July 10, 2025 letter); §48.108 adds an early education allotment of 0.1 times the basic allotment for K-3 pupils who are educationally disadvantaged or emergent bilingual.",
+   "voucher": "§29.353: a program fund inside general revenue, administered by the Comptroller; state money only, no federal, Available School Fund or instructional-materials money (§29.361(g)); spending capped at $1 billion for the biennium that began September 1, 2025 (§29.3521(c-1))."
+  },
+  {
+   "item": "Amount per child",
+   "public": "What the formula yields: TEA puts it at $8,765 for a typical four-year-old in 2025-26, $9,977 with facilities, state and local money together; state spending alone was $4,395 per enrolled child in 2024-25 (NIEER).",
+   "voucher": "§29.361(a)(1): 85 percent of the statewide average state and local funding per student in average daily attendance, as estimated by the commissioner each January 15 (§29.361(c)): $10,474 for 2026-27. A child with a disability also gets the funding the district would have received for the child, capped at $30,000 (§29.361(a)(2), (b)); a home-schooled child gets $2,000 (§29.361(b-1)); late enrolments are prorated (§29.361(d)). Deposited 25% on July 1, 25% on October 1 and 50% on February 1 (Comptroller)."
+  },
+  {
+   "item": "Who may provide it",
+   "public": "The district itself, Head Start, or a private partner that is an eligible private provider under §29.171 (licensed by the state, in good standing, meeting the quality criteria); a contracted private operator must meet child-care licensing and class-size rules (§29.1532(b)). In 2024-25 districts delivered 91% of public pre-K directly, Head Start partners 8%, child-care partners 1%.",
+   "voucher": "§29.358(b): a private school must be accredited by a TEPSAC- or TEA-recognized body and have operated for two years; for a provider serving pre-K or kindergarten children, §29.358(b)(6) requires the §29.171 eligible-private-provider standard, which the program lists as licensed and accredited, Texas Rising Star three-star or better, Texas School Ready, or a district partner."
+  },
+  {
+   "item": "Tuition and pass-through",
+   "public": "No tuition for eligible children (§29.153(a-1)); a district may run tuition-supported or district-financed pre-K for other children at no more than cost (§29.1531). HB 2 (2025): a partner provider must receive at least 85% of the child’s funding and, from 2027-28, a district needs an intermediary’s finding that no qualified private provider is available before it adds pre-K capacity or charges tuition (TEA letter, Aug. 20, 2026).",
+   "voucher": "The account pays the provider’s standard tuition and fees directly; a provider may not charge a participating child more than its standard price or rebate any of it to the family (§29.365). Providers set their own tuition; the account carries unspent money forward (§29.361(e))."
+  }
+ ],
+ "note": "Statute text: Education Code chapters 29 and 48 (Texas statutes site, read December 10, 2026) and SB 2 as enrolled, 89th Legislature; HB 2 (2025) changes as described in TEA’s letters of July 10, 2025 and August 20, 2026 (S19) and its HB 2 guidance; amounts from the Comptroller (S8, S13), TEA (S16, S18) and NIEER (S18); delivery shares from TEA’s April 30, 2026 Task Force presentation (S18)."
+}
