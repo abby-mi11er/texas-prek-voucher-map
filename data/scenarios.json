@@ -42,6 +42,24 @@
   "note": "TWC-administered subsidy with a higher income limit (about $80,000 for a family of three, per the Chronicle)"
  },
  {
+  "who": "Eligible 4-year-olds not enrolled in public pre-K (TEA: about 57,000)",
+  "children": 57000,
+  "cost": 597018000,
+  "note": "the unserved eligible 4-year-olds; TEA registration page"
+ },
+ {
+  "who": "Eligible 3-year-olds not enrolled in public pre-K (TEA: about 225,000)",
+  "children": 225000,
+  "cost": 2356650000,
+  "note": "TEA registration page; 3-year-old pre-K is optional for districts"
+ },
+ {
+  "who": "All eligible children not in public pre-K (Tribune: 282,000)",
+  "children": 282000,
+  "cost": 2953668000,
+  "note": "Texas Tribune, Dec. 17, 2025, citing TEA"
+ },
+ {
   "who": "Every child now in public pre-K (Oct. 2025)",
   "children": 249072,
   "cost": 2608780128,

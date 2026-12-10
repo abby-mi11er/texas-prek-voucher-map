@@ -265,6 +265,24 @@
    "note": "TWC-administered subsidy with a higher income limit (about $80,000 for a family of three, per the Chronicle)"
   },
   {
+   "who": "Eligible 4-year-olds not enrolled in public pre-K (TEA: about 57,000)",
+   "children": 57000,
+   "cost": 597018000,
+   "note": "the unserved eligible 4-year-olds; TEA registration page"
+  },
+  {
+   "who": "Eligible 3-year-olds not enrolled in public pre-K (TEA: about 225,000)",
+   "children": 225000,
+   "cost": 2356650000,
+   "note": "TEA registration page; 3-year-old pre-K is optional for districts"
+  },
+  {
+   "who": "All eligible children not in public pre-K (Tribune: 282,000)",
+   "children": 282000,
+   "cost": 2953668000,
+   "note": "Texas Tribune, Dec. 17, 2025, citing TEA"
+  },
+  {
    "who": "Every child now in public pre-K (Oct. 2025)",
    "children": 249072,
    "cost": 2608780128,
@@ -386,6 +404,43 @@
   ],
   "source": "TEA, Enrollment in Texas Public Schools 2025-26, Table 10 (PEIMS snapshots Oct. 2024 and Oct. 2025); Comptroller dashboard funded participants as of 11/10/2026"
  },
+ "compare": [
+  {
+   "item": "Who qualifies",
+   "public": "Children who meet the free-public-pre-K rule (Education Code 29.153): low income, English learner, homeless, foster, military, Star of Texas, teacher's child; about half of all 3- and 4-year-olds",
+   "voucher": "The same rule, by statute (SB 2, 29.355); a disability alone does not qualify a pre-K child"
+  },
+  {
+   "item": "What the state pays per child, 2025-26",
+   "public": "Formula funding for a typical 4-year-old: $8,765 for operations, $9,977 with facilities (state and local money together); state spending per child enrolled was $4,395 in 2024-25",
+   "voucher": "$10,474, all state money; 85% of the statewide average state and local funding per pupil"
+  },
+  {
+   "item": "Children served",
+   "public": "249,072 in pre-K in October 2025 (200,876 four-year-olds, 48,196 three-year-olds); 52% of all 4-year-olds, 11% of 3-year-olds",
+   "voucher": "11,307 pre-K and 9,954 kindergarten accounts funded by November 10, 2026"
+  },
+  {
+   "item": "Eligible but not served",
+   "public": "About 57,000 eligible 4-year-olds and 225,000 eligible 3-year-olds not enrolled (TEA); 282,000 (Tribune)",
+   "voucher": "8,190 eligible pre-K applicants not funded; 36,666 pre-K applications, the most of any grade, 18,677 of them ineligible"
+  },
+  {
+   "item": "Who delivers it",
+   "public": "School districts directly for 91% of public pre-K children; Head Start partners 8%; licensed child-care partners 1% (2024-25); 14 districts reported formal child-care partnerships",
+   "voucher": "854 stand-alone pre-K/K centers paid $13.9 million; most voucher pre-K children sit in pre-K–12 private schools"
+  },
+  {
+   "item": "Rules for private partners",
+   "public": "Since 2025-26 a district must pass at least 85% of a child's funding to a partner provider; from 2027-28 it must get an intermediary's finding that no qualified provider is available before building new pre-K capacity or charging tuition (HB 2, 2025)",
+   "voucher": "A pre-K provider must be licensed and accredited, Texas Rising Star 3-star or better, in Texas School Ready, or a district partner (29.171)"
+  },
+  {
+   "item": "Annual cost of the whole program",
+   "public": "About $1 billion a year in state pre-K spending (NIEER, 2024-25: $996.6 million)",
+   "voucher": "$1 billion appropriated for 2026-27; the Comptroller has asked for $2 billion a year for 2028-29; the LBB's fiscal note rises to $4.8 billion by 2030"
+  }
+ ],
  "pacs": [
   {
    "PAC": "AFC Victory Fund",
