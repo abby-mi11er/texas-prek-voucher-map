@@ -251,7 +251,7 @@ function renderTiles(rows){
   document.getElementById('tiles').innerHTML=`
     <div class="tile"><div class="k">Schools paid</div><div class="v">${prim.length.toLocaleString()}</div><div class="s">of ${META.paid_schools.toLocaleString()} statewide</div></div>
     <div class="tile"><div class="k">Voucher money paid</div><div class="v">${moneyS(tot)}</div><div class="s">to 30 Oct 2026</div></div>
-    <div class="tile"><div class="k">Pre-K and K children with a voucher</div><div class="v">${META.estimate?META.estimate.kids_pkk.toLocaleString():'21,261'}</div><div class="s">${META.estimate?'about '+Math.round(100*META.estimate.kids_pkk/META.estimate.kids)+'% of all funded children; about '+moneyS(META.estimate.mid)+' paid to their schools, '+Math.round(META.estimate.share_mid)+'% of the money (estimate)':''}</div></div>
+    <div class="tile"><div class="k">Pre-K and K children with a voucher</div><div class="v">${META.estimate?META.estimate.kids_pkk.toLocaleString():'21,261'}</div><div class="s">${META.estimate?Math.round(100*META.estimate.kids_pkk/META.estimate.kids)+'% of all funded children (dashboard count) · about '+moneyS(META.estimate.mid)+' paid to their schools, '+Math.round(META.estimate.share_mid)+'% of the money (estimate, range '+moneyS(META.estimate.low)+' to '+moneyS(META.estimate.high)+')':''}</div></div>
     <div class="tile"><div class="k">Board members who gave</div><div class="v">${gave.size}</div><div class="s">${money(gaveTot)} to Abbott + Patrick</div></div>`;
 }
 function cardHTML(s){
