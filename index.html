@@ -374,6 +374,7 @@ function welcome(){
     <button class="btn" onclick="quick('gave')">Schools where a board member gave</button>
     <button class="btn" onclick="quick('prek')">Pre-K/K-only centers</button>
     <button class="btn" onclick="quick('chains')">Child-care chains</button>
+    <button class="btn" onclick="quick('public')">Public schools with pre-K or K (switch on)</button>
     <button class="btn" onclick="document.getElementById('findings').showModal()">Key findings from the report</button>
     <a class="btn" style="border-color:var(--accent);color:var(--accent)" href="prek-cost.html">Could vouchers pay for pre-K and K? What it would cost</a>
   </div></div>
@@ -387,6 +388,7 @@ function quick(what){
   if(what==='chains'){setSys('chain');}
   if(what==='prek'){setSys('all');state.band='Pre-K/K-only center';document.getElementById('bandSel').value=state.band;}
   if(what==='gave'){setSys('all');state.donorOnly=true;document.getElementById('donorOnly').checked=true;state.sort='donor';document.getElementById('sortSel').value='donor';}
+  if(what==='public'){const cb=document.getElementById('showPublic');cb.checked=true;cb.dispatchEvent(new Event('change'));}
   state.limit=150;renderList();
   if(what==='alpha'){const t=S.find(x=>/texas sports academy/i.test(x.name)&&x.paid);if(t)select(t.i,true);}
   else {document.getElementById('drawer').hidden=true;map.flyTo({center:[-98.8,31.3],zoom:5.6});}
