@@ -3,7 +3,7 @@
  "low": 57814555,
  "high": 71087823,
  "even_split": 55393390,
- "per_child_uniform": 56780883,
+ "per_child_uniform": 56774322,
  "total": 297282108,
  "share_mid": 22.2,
  "share_low": 19.4,
@@ -51,7 +51,7 @@
  ],
  "per_child": [
   {
-   "group": "Pre-K and kindergarten (estimate)",
+   "group": "Pre-K and kindergarten (dollars estimated)",
    "dollars": 66088679,
    "dollars_low": 57814555,
    "dollars_high": 71087823,
@@ -61,7 +61,7 @@
    "per_child_high": 3344
   },
   {
-   "group": "Grades 1 to 12 (estimate)",
+   "group": "Grades 1 to 12 (dollars estimated)",
    "dollars": 231193429,
    "dollars_low": 226194285,
    "dollars_high": 239467553,
@@ -71,7 +71,7 @@
    "per_child_high": 2659
   },
   {
-   "group": "All funded children (reported)",
+   "group": "All funded children (dollars reported)",
    "dollars": 297282108,
    "dollars_low": 297282108,
    "dollars_high": 297282108,
